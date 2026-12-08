@@ -7,3 +7,6 @@ binding = "DB"
 database_name = "waline"
 database_id = "57219e40-6270-4168-9539-6f3b21c2576a"
 migrations_dir = "node_modules/@waline/worker/migrations"
+
+[vars]
+GITHUB_ID = "Ov23lizSyM6i6ERefpyg"
