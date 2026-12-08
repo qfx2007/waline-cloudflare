@@ -1,4 +1,4 @@
-name = "waline"
+name = 'waline-cloudflare'
 main = "index.js"
 compatibility_date = "2026-09-30"
 
