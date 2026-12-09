@@ -11,3 +11,4 @@ migrations_dir = "node_modules/@waline/worker/migrations"
 [vars]
 GITHUB_ID = "Ov23lizSyM6i6ERefpyg"
 LOGIN = "enable"
+OAUTH_URL = "https://oauth.lithub.cc"
